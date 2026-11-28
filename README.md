@@ -55,10 +55,36 @@ El save y el replay de cada segmento se descargan solos cuando entras a la sala.
 - Ves a los demás runners como fantasmas, con su nombre y su punto en el radar.
 - El reloj de la carrera está arriba en la pantalla.
 - F10 oculta los fantasmas, el chat y los avisos, por si quieres correr sin distracciones.
-- Para resetear, usa Cargar partida en el slot 8 si corres un segmento, o Nueva partida en FULL RUN y LOS SANTOS. La sala te lo recuerda en pantalla.
-- El botón de replay del juego reproduce el replay del segmento. Sirve para saltarte los fundidos entre cinemáticas.
+- Para resetear, usa Cargar partida en el slot 8 si corres un segmento, o Nueva partida en FULL RUN y LOS SANTOS. Más detalles en [Saves y replays en una sala](#saves-y-replays-en-una-sala).
+- F1, F2 y F3 funcionan igual que en el juego normal, con un replay propio de la run.
 - Puedes dejar la ventana del juego en segundo plano y la sala sigue activa.
 - Si se te corta internet, el juego se reconecta solo y el servidor te guarda el lugar durante 30 segundos. Tu tiempo sigue corriendo y los demás ven que perdiste la conexión y que volviste.
+
+### Saves y replays en una sala
+
+Un segmento es como empezar la run desde la mitad: llegas con un save y con un replay que ya existían en tu disco. La sala te da los dos. Tus archivos de siempre no se tocan.
+
+**El save: slot 8**
+
+- Al entrar a una sala de segmento, el slot 8 del menú Cargar partida muestra el save del segmento, no el tuyo.
+- La run empieza cargando ese save. Para resetear, abre Cargar partida y elige el slot 8: vuelves al inicio del segmento.
+- Si guardas la partida durante la run, se escribe en tus slots reales. Al volver a cargar el slot 8 en la sala, carga otra vez el save del segmento.
+- Cuando sales de la sala, el slot 8 vuelve a mostrar tu propia partida.
+
+**El replay: F1, F2 y F3**
+
+- F1 reproduce los últimos segundos que acabas de jugar.
+- F2 guarda esa grabación.
+- F3 reproduce la grabación guardada.
+
+Dentro de una sala, F2 y F3 usan un replay de la run, separado de tu `replay.rep`:
+
+- Al empezar, ese replay es el del segmento, grabado para saltar los fundidos. Si presionas F3 sin haber grabado nada, ves ese.
+- Si grabas con F2 (por ejemplo, una PCJ en Life's a Beach o justo un fundido), F3 reproduce tu grabación.
+- Cada reset, sea cargar el slot 8 o Nueva partida, vuelve a poner el replay del segmento. Lo que grabaste con F2 se pierde, igual que si empezaras la run de nuevo.
+- En FULL RUN y LOS SANTOS no hay replay de segmento: F3 no reproduce nada hasta que grabes algo con F2.
+- Los otros runners no aparecen en tus replays: ni se graban ni se ven mientras miras uno. Ellos ven tu última posición hasta que termina.
+- Cuando sales de la sala, F2 y F3 vuelven a usar tu `replay.rep` de siempre.
 
 ### Chat
 
@@ -95,8 +121,8 @@ Para desinstalar, borra el `.asi` de la carpeta `scripts`.
 
 ## Preguntas
 
-**¿Modifica mis partidas guardadas?**
-No. Los saves de los segmentos se guardan aparte, y el slot 8 vuelve a mostrar tu partida cuando sales de la sala.
+**¿Modifica mis partidas guardadas o mi replay?**
+No. Los saves y replays de los segmentos se guardan aparte. Al salir de la sala, el slot 8 vuelve a mostrar tu partida y F2/F3 vuelven a usar tu `replay.rep`.
 
 **¿Cambia algo si juego solo?**
 No. Mientras no estés en una sala, el juego funciona igual que siempre.
