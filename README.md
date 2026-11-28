@@ -79,7 +79,7 @@ Un segmento es como empezar la run desde la mitad: llegas con un save y con un r
 
 Dentro de una sala, F2 y F3 usan un replay de la run, separado de tu `replay.rep`:
 
-- Al empezar, ese replay es el del segmento, grabado para saltar los fundidos. Si presionas F3 sin haber grabado nada, ves ese.
+- Al empezar, ese replay es el del segmento. Si presionas F3 sin haber grabado nada, ves ese.
 - Si grabas con F2 (por ejemplo, una PCJ en Life's a Beach o justo un fundido), F3 reproduce tu grabación.
 - Cada reset, sea cargar el slot 8 o Nueva partida, vuelve a poner el replay del segmento. Lo que grabaste con F2 se pierde, igual que si empezaras la run de nuevo.
 - En FULL RUN y LOS SANTOS no hay replay de segmento: F3 no reproduce nada hasta que grabes algo con F2.
