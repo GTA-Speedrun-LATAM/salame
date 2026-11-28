@@ -1,10 +1,16 @@
 # SA:LAME
 
+[![Última versión](https://img.shields.io/github/v/release/pcamposu/salame-online?label=versi%C3%B3n)](../../releases/latest)
+[![Descargas](https://img.shields.io/github/downloads/pcamposu/salame-online/total?label=descargas)](../../releases)
+[![GTA San Andreas 1.0 US](https://img.shields.io/badge/GTA%20SA-1.0%20US-orange)](#requisitos)
+[![Requiere SpeedrunSilentPatchSA](https://img.shields.io/badge/requiere-SpeedrunSilentPatchSA-blue)](https://ssp.gta.run/)
+[![Discord](https://img.shields.io/badge/Discord-GTA%20Speedrun%20LATAM-5865F2?logo=discord&logoColor=white)](https://discord.gg/DcGSeSgkFG)
+
 **San Andreas: Live Async Multiplayer Engine.** Carreras de speedrun de GTA San Andreas contra otros runners, en vivo.
 
 El nombre describe cómo funciona. Cada runner juega su propia partida, sin compartir mundo con nadie (por eso es asíncrono), pero todos salen al mismo tiempo y se ven en pantalla mientras corren (por eso es en vivo). Los demás aparecen como fantasmas: no chocan contigo, no te hacen daño y no cambian nada de tu partida.
 
-SA:LAME es un proyecto de la comunidad GTA Speedrun LATAM y es de uso exclusivo para sus miembros. Para jugar, entra al [Discord](https://discord.gg/DcGSeSgkFG).
+SA:LAME es un proyecto de la comunidad GTA Speedrun LATAM. Cualquiera puede descargarlo y jugar, no hace falta ser parte de la comunidad. En el [Discord](https://discord.gg/DcGSeSgkFG) se organizan carreras, se anuncian versiones nuevas y se reportan problemas.
 
 ![Menú de Online Races](imagenes/menu.jpg)
 
@@ -95,12 +101,12 @@ No. Los saves de los segmentos se guardan aparte, y el slot 8 vuelve a mostrar t
 **¿Cambia algo si juego solo?**
 No. Mientras no estés en una sala, el juego funciona igual que siempre.
 
-**¿Puedo usarlo fuera de la comunidad?**
-No. SA:LAME es exclusivo de la comunidad GTA Speedrun LATAM.
+**¿Tengo que estar en la comunidad para jugar?**
+No. Cualquiera que descargue el `.asi` puede entrar a las salas. El Discord sirve para encontrar gente con quien correr.
 
 **¿Dónde reporto problemas o propongo ideas?**
 En el [Discord de la comunidad](https://discord.gg/DcGSeSgkFG).
 
 ## Licencia
 
-SA:LAME es software cerrado. Los miembros de la comunidad pueden descargarlo y usarlo gratis. No se permite redistribuirlo, modificarlo ni venderlo. Los detalles están en [LICENSE](LICENSE).
+SA:LAME es software cerrado. Cualquiera puede descargarlo y usarlo gratis. No se permite redistribuirlo, modificarlo ni venderlo. Los detalles están en [LICENSE](LICENSE).
