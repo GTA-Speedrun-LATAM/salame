@@ -1,138 +1,162 @@
 # SA:LAME
 
-[![Última versión](https://img.shields.io/github/v/release/pcamposu/salame-online?label=versi%C3%B3n)](../../releases/latest)
-[![Descargas](https://img.shields.io/github/downloads/pcamposu/salame-online/total?label=descargas)](../../releases)
-[![GTA San Andreas 1.0 US](https://img.shields.io/badge/GTA%20SA-1.0%20US-orange)](#requisitos)
-[![Requiere SpeedrunSilentPatchSA](https://img.shields.io/badge/requiere-SpeedrunSilentPatchSA-blue)](https://ssp.gta.run/)
+**English** · [Español](README.es.md) · [Português](README.pt.md) · [Polski](README.pl.md)
+
+[![Latest version](https://img.shields.io/github/v/release/pcamposu/salame-online?label=version)](../../releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/pcamposu/salame-online/total?label=downloads)](../../releases)
+[![GTA San Andreas 1.0 US](https://img.shields.io/badge/GTA%20SA-1.0%20US-orange)](#requirements)
+[![Requires SpeedrunSilentPatchSA](https://img.shields.io/badge/requires-SpeedrunSilentPatchSA-blue)](https://ssp.gta.run/)
 [![Discord](https://img.shields.io/badge/Discord-GTA%20Speedrun%20LATAM-5865F2?logo=discord&logoColor=white)](https://discord.gg/DcGSeSgkFG)
 
-**San Andreas: Live Async Multiplayer Engine.** Carreras de speedrun de GTA San Andreas contra otros runners, en vivo.
+**San Andreas: Live Async Multiplayer Engine.** Live GTA San Andreas speedrun races against other runners.
 
-El nombre describe cómo funciona. Cada runner juega su propia partida, sin compartir mundo con nadie (por eso es asíncrono), pero todos salen al mismo tiempo y se ven en pantalla mientras corren (por eso es en vivo). Los demás aparecen como fantasmas: no chocan contigo, no te hacen daño y no cambian nada de tu partida.
+The name says how it works. Every runner plays their own game and shares no world with anyone (that's the async part), but everyone starts at the same moment and sees the others on screen while they run (that's the live part). The others show up as ghosts: they don't collide with you, can't hurt you and don't change anything in your game.
 
-SA:LAME es un proyecto de la comunidad GTA Speedrun LATAM. Cualquiera puede descargarlo y jugar, no hace falta ser parte de la comunidad. En el [Discord](https://discord.gg/DcGSeSgkFG) se organizan carreras, se anuncian versiones nuevas y se reportan problemas.
+SA:LAME is a project of the GTA Speedrun LATAM community. Anyone can download it and play; you don't need to be part of the community. Races are organized, new versions announced and problems reported on the [Discord](https://discord.gg/DcGSeSgkFG).
 
-![Menú de Online Races](imagenes/menu.jpg)
+![Online Races menu](imagenes/menu.jpg)
 
-El mod agrega una opción al menú del juego, Online Races. Desde ahí entras al lobby, creas una sala o eliges una, y empiezas la run con los demás. Al final, la sala muestra quién llegó primero y con qué tiempo.
+The mod adds an option to the game menu, Online Races. From there you enter the lobby, create or pick a room, and start the run with everyone else. At the end, the room shows who finished first and in what time.
 
-Fuera de una sala, el juego funciona igual que siempre.
+Outside a room, the game works exactly as always.
 
-[Descargar la última versión](../../releases/latest) · [Discord de la comunidad](https://discord.gg/DcGSeSgkFG)
+[Download the latest version](../../releases/latest) · [Community Discord](https://discord.gg/DcGSeSgkFG)
 
-## Qué incluye
+## What's included
 
-### Lobby y salas
+### Lobby and rooms
 
-![Lista de salas](imagenes/salas.png)
+![Room list](imagenes/lobby-en.png)
 
-- La lista muestra cada sala con su nombre, tipo de run, jugadores, líder y estado.
-- Puedes crear tu propia sala y ponerle clave.
-- El juego te pide tu nombre una sola vez, dentro del menú, y lo recuerda.
-- Si el líder se va, la sala elige a otro. Cuando queda vacía, se borra.
+- The list shows each room's name, run type, players, leader, password and status.
+- You can create your own room, with a password and a time limit.
+- The game asks for your name once, inside the menu, and remembers it. Two players can use the same name: each one carries a number next to it, like `ana (12)`.
+- A room holds up to 1000 players. Your game only draws the players near you.
+- If the leader leaves, the room picks another one. When it's empty, it's deleted.
 
-### Tipos de run
+![Create a room](imagenes/crear-sala-en.png)
 
-- FULL RUN y LOS SANTOS empiezan desde una partida nueva.
-- BADLANDS, SAN FIERRO, DESERT, LAS VENTURAS y RTLS empiezan desde un save fijo del segmento.
+### Languages
 
-El save y el replay de cada segmento se descargan solos cuando entras a la sala. No necesitas copiar archivos ni tocar tus partidas guardadas.
+The mod is in English, Spanish, Portuguese and Polish. Pick one under LANGUAGE, above the room list.
 
-### Antes de empezar
+### Run types
 
-![Sala esperando](imagenes/sala.png)
+- FULL RUN and LOS SANTOS start from a new game.
+- BADLANDS, SAN FIERRO, DESERT, LAS VENTURAS and RTLS start from a fixed segment save.
+- ALL RACES: win every race, in any order you like.
 
-- Cada jugador marca LISTO y el líder presiona ARRANCAR.
-- En REGLAS, el líder cambia el tipo de run, el tiempo límite y la clave.
-- Hay una cuenta regresiva de 3 segundos y todos cargan la partida a la vez.
+Each segment's save and replay download on their own when you join the room. You don't need to copy files or touch your saves.
 
-![Cuenta regresiva](imagenes/cuenta-regresiva.jpg)
+### Before the start
 
-### Durante la run
+![Waiting room](imagenes/sala-pt.png)
 
-![Dos jugadores en Angel Pine](imagenes/dos-jugadores.png)
+- Every player marks I'M READY and the leader starts the run. Each name shows its ping.
+- In RULES, the leader changes the run type, the time limit and the password.
+- There's a 3-second countdown and everyone loads the game at once.
 
-- Ves a los demás runners como fantasmas, con su nombre y su punto en el radar.
-- El reloj de la carrera está arriba en la pantalla.
-- F10 oculta los fantasmas, el chat y los avisos, por si quieres correr sin distracciones.
-- Para resetear, usa Cargar partida en el slot 8 si corres un segmento, o Nueva partida en FULL RUN y LOS SANTOS. Más detalles en [Saves y replays en una sala](#saves-y-replays-en-una-sala).
-- F1, F2 y F3 funcionan igual que en el juego normal, con un replay propio de la run.
-- Puedes dejar la ventana del juego en segundo plano y la sala sigue activa.
-- Si se te corta internet, el juego se reconecta solo y el servidor te guarda el lugar durante 30 segundos. Tu tiempo sigue corriendo y los demás ven que perdiste la conexión y que volviste.
+![Countdown](imagenes/cuenta-regresiva.jpg)
 
-### Saves y replays en una sala
+### During the run
 
-Un segmento es como empezar la run desde la mitad: llegas con un save y con un replay que ya existían en tu disco. La sala te da los dos. Tus archivos de siempre no se tocan.
+![The start](imagenes/largada.png)
 
-**El save: slot 8**
+- You see the other runners as ghosts, with their name and a dot on the radar.
+- The race clock sits at the top of the screen.
+- On the right, live standings like LiveSplit: position, times and missions. F8 switches them between full, without missions, or compact.
+- F9 hides the other players. F10 hides the chat, the standings and the notices, if you'd rather run without distractions.
+- To reset, use Load Game on slot 8 in a segment, or New Game in FULL RUN and LOS SANTOS. More in [Saves and replays in a room](#saves-and-replays-in-a-room).
+- Saving and loading your own games during the run is fine. Loading a save from outside the run makes you DNF.
+- F1, F2 and F3 work like in the normal game, with the run's own replay.
+- You can leave the game window in the background and the room stays active.
+- If your internet drops, the game reconnects on its own and the server holds your place for 30 seconds. Your time keeps running and the others see that you dropped and came back.
 
-- Al entrar a una sala de segmento, el slot 8 del menú Cargar partida muestra el save del segmento, no el tuyo.
-- La run empieza cargando ese save. Para resetear, abre Cargar partida y elige el slot 8: vuelves al inicio del segmento.
-- Si guardas la partida durante la run, se escribe en tus slots reales. Al volver a cargar el slot 8 en la sala, carga otra vez el save del segmento.
-- Cuando sales de la sala, el slot 8 vuelve a mostrar tu propia partida.
+![Mid-run](imagenes/en-carrera.png)
 
-**El replay: F1, F2 y F3**
+### Customize
 
-- F1 reproduce los últimos segundos que acabas de jugar.
-- F2 guarda esa grabación.
-- F3 reproduce la grabación guardada.
+![Customize](imagenes/personalizar-en.png)
 
-Dentro de una sala, F2 y F3 usan un replay de la run, separado de tu `replay.rep`:
+In Online, CUSTOMIZE opens a test game with an example CJ. There you can:
 
-- Al empezar, ese replay es el del segmento. Si presionas F3 sin haber grabado nada, ves ese.
-- Si grabas con F2 (por ejemplo, una PCJ en Life's a Beach o justo un fundido), F3 reproduce tu grabación.
-- Cada reset, sea cargar el slot 8 o Nueva partida, vuelve a poner el replay del segmento. Lo que grabaste con F2 se pierde, igual que si empezaras la run de nuevo.
-- En FULL RUN y LOS SANTOS no hay replay de segmento: F3 no reproduce nada hasta que grabes algo con F2.
-- Los otros runners no aparecen en tus replays: ni se graban ni se ven mientras miras uno. Ellos ven tu última posición hasta que termina.
-- Cuando sales de la sala, F2 y F3 vuelven a usar tu `replay.rep` de siempre.
+- Drag the chat, the standings, the notices and the controls somewhere else, and resize them with the wheel or the corner. Right-click puts a panel back.
+- Choose how visible the ghosts are: their bodies, cars, names, bars and stars.
+- Change the keys for the chat, the standings, and hiding players or the interface.
+
+Save and exit applies the changes. Exit without saving drops them.
+
+### Saves and replays in a room
+
+A segment is like starting the run halfway through: you arrive with a save and a replay that already existed on your disk. The room gives you both. Your own files are never touched.
+
+**The save: slot 8**
+
+- When you join a segment room, slot 8 in the Load Game menu shows the segment's save, not yours.
+- The run starts by loading that save. To reset, open Load Game and pick slot 8: you're back at the start of the segment.
+- If you save during the run, it goes to your real slots. Loading slot 8 again in the room loads the segment save again.
+- When you leave the room, slot 8 shows your own game again.
+
+**The replay: F1, F2 and F3**
+
+- F1 plays back the last seconds you just played.
+- F2 saves that recording.
+- F3 plays the saved recording.
+
+Inside a room, F2 and F3 use a replay of the run, separate from your `replay.rep`:
+
+- At the start, that replay is the segment's. If you press F3 before recording anything, that's what you see.
+- If you record with F2 (say, a PCJ in Life's a Beach or right at a fade), F3 plays your recording.
+- Every reset, whether loading slot 8 or New Game, puts the segment replay back. What you recorded with F2 is lost, just as if you'd started the run over.
+- FULL RUN and LOS SANTOS have no segment replay: F3 plays nothing until you record something with F2.
+- The other runners don't appear in your replays: they're neither recorded nor shown while you watch one. They see your last position until it ends.
+- When you leave the room, F2 and F3 go back to your usual `replay.rep`.
 
 ### Chat
 
-![Chat](imagenes/chat.jpg)
+In the room menu, press Y to type. During the run, press T. It's the same conversation in both places, and long messages wrap to the next line instead of being cut.
 
-Presiona Y para escribirle al resto de la sala, también en medio de la run.
+### Finish line and results
 
-### Meta y resultados
+- The mod detects when you reach the finish of each run type, for example the Mission Passed of the segment's last mission.
+- The server stamps the time, the same way for everyone.
+- When someone finishes, a notice shows up on screen. At the end you get the results table.
+- Once the first runner finishes, the rest have 10 minutes. Whoever doesn't finish is DNF.
+- Six seconds after the end, everyone goes back to the room menu for the next run.
 
-- El mod detecta cuándo llegas a la meta de cada tipo de run, por ejemplo el Mission Passed de la última misión del segmento.
-- El servidor marca el tiempo, igual para todos.
-- Cuando alguien termina, aparece un aviso en pantalla. Al final se muestra la tabla de resultados.
-- Cuando llega el primero, el resto tiene 10 minutos. Quien no termine queda como DNF.
-- Seis segundos después del final, todos vuelven al menú de la sala para la siguiente run.
+## Installation
 
-## Instalación
+### Requirements
 
-### Requisitos
+- GTA San Andreas for PC, version 1.0 US.
+- SpeedrunSilentPatchSA, downloadable at [ssp.gta.run](https://ssp.gta.run/). Without it, the menu shows *Online Races (needs SSP)* in red and won't let you in.
 
-- GTA San Andreas para PC, versión 1.0 US.
-- SpeedrunSilentPatchSA, que se descarga en [ssp.gta.run](https://ssp.gta.run/). Sin él, Online Races aparece en rojo como *DISABLED RACES* y no te deja entrar.
+### Steps
 
-### Pasos
+1. Install SpeedrunSilentPatchSA following the instructions at [ssp.gta.run](https://ssp.gta.run/).
+2. Download `salame-X.Y.Z.asi` from [Releases](../../releases/latest).
+3. Copy the file into the game's `scripts` folder. If it doesn't exist, create it next to `gta_sa.exe`.
+4. Open the game, press Esc and go into Online Races.
+5. Type your name and pick a room.
 
-1. Instala SpeedrunSilentPatchSA siguiendo las instrucciones de [ssp.gta.run](https://ssp.gta.run/).
-2. Descarga `salame-X.Y.Z.asi` desde [Releases](../../releases/latest).
-3. Copia el archivo en la carpeta `scripts` del juego. Si no existe, créala junto a `gta_sa.exe`.
-4. Abre el juego, presiona Esc y entra a Online Races.
-5. Escribe tu nombre y elige una sala.
+To update, delete the old `.asi` from `scripts` and copy the new one. The server doesn't accept old versions: if yours doesn't match, the game tells you whether to update the mod or wait for the server to be updated.
 
-Para actualizar, borra el `.asi` anterior de `scripts` y copia el nuevo. El servidor no acepta versiones viejas, así que revisa Releases de vez en cuando o sigue los anuncios en Discord.
+To uninstall, delete the `.asi` from the `scripts` folder.
 
-Para desinstalar, borra el `.asi` de la carpeta `scripts`.
+## Questions
 
-## Preguntas
+**Does it change my saves or my replay?**
+No. Segment saves and replays are kept separately. When you leave the room, slot 8 shows your game again and F2/F3 go back to your `replay.rep`.
 
-**¿Modifica mis partidas guardadas o mi replay?**
-No. Los saves y replays de los segmentos se guardan aparte. Al salir de la sala, el slot 8 vuelve a mostrar tu partida y F2/F3 vuelven a usar tu `replay.rep`.
+**Does anything change if I play alone?**
+No. As long as you're not in a room, the game works exactly as always.
 
-**¿Cambia algo si juego solo?**
-No. Mientras no estés en una sala, el juego funciona igual que siempre.
+**Do I have to be in the community to play?**
+No. Anyone who downloads the `.asi` can join rooms. The Discord is for finding people to race with.
 
-**¿Tengo que estar en la comunidad para jugar?**
-No. Cualquiera que descargue el `.asi` puede entrar a las salas. El Discord sirve para encontrar gente con quien correr.
+**Where do I report problems or suggest ideas?**
+On the [community Discord](https://discord.gg/DcGSeSgkFG).
 
-**¿Dónde reporto problemas o propongo ideas?**
-En el [Discord de la comunidad](https://discord.gg/DcGSeSgkFG).
+## License
 
-## Licencia
-
-SA:LAME es software cerrado. Cualquiera puede descargarlo y usarlo gratis. No se permite redistribuirlo, modificarlo ni venderlo. Los detalles están en [LICENSE](LICENSE).
+SA:LAME is closed-source software. Anyone can download and use it for free. Redistributing, modifying or selling it is not allowed. Details in [LICENSE](LICENSE).
