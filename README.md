@@ -13,7 +13,7 @@
 >
 > Thanks to joak0o, aze47, adsharega, terkz, d4n1elit0_xd and everyone who ran, reported a bug or put up with a broken version without complaining (much). Special thanks to EzeKah, who tested everything, found bugs nobody else could see and brought ideas to get more people on board. I'm surely forgetting someone: sorry, this is for you too.
 >
-> — evadirlo
+> evadirlo
 
 [![Latest version](https://img.shields.io/github/v/release/pcamposu/salame-online?label=version)](../../releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/pcamposu/salame-online/total?label=downloads)](../../releases)
