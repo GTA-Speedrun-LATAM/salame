@@ -2,6 +2,19 @@
 
 [English](README.md) · [Español](README.es.md) · [Português](README.pt.md) · **Polski**
 
+> ## Projekt zarchiwizowany: serwer Online Races jest wyłączony
+> Mod nadal się instaluje, ale nie połączy się z żadnym pokojem. Jeśli ktoś ze społeczności przejmie projekt i z powrotem uruchomi serwer, ogłosimy to na [Discordzie](https://discord.gg/DcGSeSgkFG).
+>
+> Ten mod narodził się z długich nocy i prostego pomysłu: speedrun San Andreas nie musi być czymś, co robi się w pojedynkę. To były tygodnie zarwanych nocy: pierwsza rzecz, którą otwierałem po przebudzeniu, i ostatnia, którą zamykałem. Były pokoje, które padały w środku runu, i poranki spędzone na szukaniu crasha, który zdarzał się tylko na jednym komputerze.
+>
+> W pewnym momencie, między tym wszystkim a sprawami, które nie mają tu znaczenia, skończyły mi się siły. Nic się nie stało z projektem ani z nikim ze społeczności. To dłuższa i bardziej moja historia, a dziś nie mam skąd wziąć tego, czego ten mod potrzebuje.
+>
+> Zabieram ze sobą to, jak razem biegaliście Los Santos, Badlands, Las Venturas, All Races i zabawne kategorie, czatowaliście w trakcie runu i biliście się o rekord o sekundy. I śmiech z bugów: własne auta znikające znikąd albo duch, który przewracał płotki drugiego gracza i psuł mu run. To się wydarzyło i zrobiliśmy to razem.
+>
+> Dzięki dla joak0o, aze47, adsharega, terkz, d4n1elit0_xd i każdego, kto biegał, zgłosił buga albo znosił zepsutą wersję bez narzekania (za bardzo). Specjalne podziękowania dla EzeKah, który testował wszystko, znajdował bugi, których nikt inny nie widział, i miał pomysły, jak przyciągnąć więcej ludzi. Na pewno o kimś zapomniałem: przepraszam, to też dla ciebie.
+>
+> — evadirlo
+
 [![Najnowsza wersja](https://img.shields.io/github/v/release/pcamposu/salame-online?label=wersja)](../../releases/latest)
 [![Pobrania](https://img.shields.io/github/downloads/pcamposu/salame-online/total?label=pobrania)](../../releases)
 [![GTA San Andreas 1.0 US](https://img.shields.io/badge/GTA%20SA-1.0%20US-orange)](#wymagania)

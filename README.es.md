@@ -2,6 +2,19 @@
 
 [English](README.md) · **Español** · [Português](README.pt.md) · [Polski](README.pl.md)
 
+> ## Proyecto archivado: el servidor de Online Races está apagado
+> El mod se instala igual, pero no puede conectar a ninguna sala. Si alguien de la comunidad lo retoma y vuelve a levantar el servidor, se anunciará en el [Discord](https://discord.gg/DcGSeSgkFG).
+>
+> Este mod nació de noches largas y de una idea simple: que correr San Andreas dejara de ser algo que se hace solo. Fueron semanas de trasnochar: era lo primero que abría al despertar y lo último que cerraba. Hubo salas que se caían a mitad de run y madrugadas buscando un crash que solo pasaba en una PC.
+>
+> En algún punto, entre todo eso y cosas que no vienen al caso, me quedé sin fuerzas. No pasó nada con el proyecto ni con nadie de la comunidad. Es más largo y más mío que eso, y hoy no tengo de dónde sacar lo que el mod necesita.
+>
+> Lo que sí me llevo es haberlos visto runnear juntos Los Santos, Badlands, Las Venturas, All Races y categorías divertidas, chatear en plena run y pelearse un récord por segundos. También reírnos de los bugs: autos propios que se despawneaban de la nada, o un fantasma que tumbaba las vallas del otro y le desbalanceaba la run. Eso existió, y lo hicimos entre todos.
+>
+> Gracias a joak0o, aze47, adsharega, terkz, d4n1elit0_xd y a cada uno que corrió, reportó un bug o aguantó una versión rota sin quejarse (mucho). Gracias especiales a EzeKah, que probó todo, encontró bugs que nadie más veía y trajo ideas para que se sumara más gente. Seguro me olvido de alguien: perdón, también va para ti.
+>
+> — evadirlo
+
 [![Última versión](https://img.shields.io/github/v/release/pcamposu/salame-online?label=versi%C3%B3n)](../../releases/latest)
 [![Descargas](https://img.shields.io/github/downloads/pcamposu/salame-online/total?label=descargas)](../../releases)
 [![GTA San Andreas 1.0 US](https://img.shields.io/badge/GTA%20SA-1.0%20US-orange)](#requisitos)
